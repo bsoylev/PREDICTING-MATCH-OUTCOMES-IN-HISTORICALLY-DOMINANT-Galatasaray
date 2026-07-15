@@ -1,0 +1,500 @@
+Date,Venue,Opponent,Opponent_Difficulty,Poss,Recent_Win_Rate_3,Recent_Win_Rate_5,Recent_Loss_Rate_5,Days_Since_Last_Match,Result
+1992-09-16,Away,pl Katowice,Other_Team,,0.5,0.5,0.2,7.0,D
+1992-09-29,Home,pl Katowice,Other_Team,,0.0,0.0,0.0,13.0,W
+1992-10-21,Away,de Frankfurt,Other_Team,,0.5,0.5,0.0,21.0,D
+1992-11-04,Home,de Frankfurt,Other_Team,,0.3333333333333333,0.3333333333333333,0.0,14.0,W
+1992-11-25,Away,it Roma,Other_Team,,0.6666666666666666,0.5,0.0,21.0,L
+1992-12-09,Home,it Roma,Other_Team,,0.3333333333333333,0.4,0.2,14.0,W
+1995-08-08,Away,cz Sparta Prague,Other_Team,,0.6666666666666666,0.6,0.2,21.0,L
+1995-08-22,Home,cz Sparta Prague,Other_Team,,0.3333333333333333,0.4,0.4,14.0,D
+1999-11-23,Away,it Bologna,Other_Team,,0.3333333333333333,0.4,0.4,21.0,D
+1999-12-09,Home,it Bologna,Other_Team,,0.0,0.2,0.4,16.0,W
+2000-03-02,Away,de Dortmund,Other_Team,,0.3333333333333333,0.4,0.2,21.0,W
+2000-03-09,Home,de Dortmund,Other_Team,,0.6666666666666666,0.4,0.2,7.0,D
+2000-03-16,Away,es Mallorca,Other_Team,,0.6666666666666666,0.4,0.0,7.0,W
+2000-03-23,Home,es Mallorca,Other_Team,,0.6666666666666666,0.6,0.0,7.0,W
+2000-04-06,Home,eng Leeds United,Other_Team,,0.6666666666666666,0.8,0.0,14.0,W
+2000-04-20,Away,eng Leeds United,Other_Team,,1.0,0.8,0.0,14.0,D
+2000-05-17,Neutral,eng Arsenal,Other_Team,,0.6666666666666666,0.6,0.0,21.0,D
+2004-02-26,Home,es Villarreal,Other_Team,,0.3333333333333333,0.6,0.0,21.0,D
+2004-03-03,Away,es Villarreal,Other_Team,,0.0,0.4,0.0,6.0,L
+2005-09-15,Away,no Tromsø,Other_Team,,0.0,0.2,0.2,21.0,L
+2005-09-29,Home,no Tromsø,Other_Team,,0.0,0.0,0.4,14.0,D
+2007-08-16,Away,hr Slaven Belupo,Other_Team,,0.0,0.0,0.4,21.0,W
+2007-08-30,Home,hr Slaven Belupo,Other_Team,,0.3333333333333333,0.2,0.4,14.0,W
+2007-09-20,Away,ch Sion,Other_Team,,0.6666666666666666,0.4,0.4,21.0,L
+2007-10-04,Home,ch Sion,Other_Team,,0.6666666666666666,0.4,0.4,14.0,W
+2007-10-25,Away,fr Bordeaux,Other_Team,,0.6666666666666666,0.6,0.2,21.0,L
+2007-11-08,Home,se Helsingborg,Other_Team,,0.3333333333333333,0.6,0.4,14.0,L
+2007-11-29,Away,gr Panionios,Other_Team,,0.3333333333333333,0.4,0.6,21.0,W
+2007-12-19,Home,at Austria Wien,Other_Team,,0.3333333333333333,0.4,0.6,20.0,D
+2008-02-13,Home,de Leverkusen,Other_Team,,0.3333333333333333,0.4,0.4,21.0,D
+2008-02-21,Away,de Leverkusen,Other_Team,,0.3333333333333333,0.2,0.4,8.0,L
+2008-09-18,Away,ch Bellinzona,Other_Team,,0.0,0.2,0.4,21.0,W
+2008-10-02,Home,ch Bellinzona,Other_Team,,0.3333333333333333,0.4,0.2,14.0,W
+2008-10-23,Home,gr Olympiacos,Other_Team,,0.6666666666666666,0.4,0.2,21.0,W
+2008-11-06,Away,pt Benfica,Other_Team,,1.0,0.6,0.2,14.0,W
+2008-11-27,Home,ua Metalist,Other_Team,,1.0,0.8,0.2,21.0,L
+2008-12-03,Away,de Hertha BSC,Other_Team,,0.6666666666666666,0.8,0.2,6.0,W
+2009-02-18,Away,fr Bordeaux,Other_Team,,0.6666666666666666,0.8,0.2,21.0,D
+2009-02-26,Home,fr Bordeaux,Other_Team,,0.3333333333333333,0.6,0.2,8.0,W
+2009-03-12,Away,de Hamburger SV,Other_Team,,0.6666666666666666,0.6,0.2,14.0,D
+2009-03-19,Home,de Hamburger SV,Other_Team,,0.3333333333333333,0.4,0.2,7.0,L
+2009-07-16,Away,kz FC Tobol,Other_Team,,0.3333333333333333,0.4,0.2,21.0,D
+2009-07-23,Home,kz FC Tobol,Other_Team,,0.0,0.2,0.2,7.0,W
+2009-07-30,Away,il Macc'bi Netanya,Other_Team,,0.3333333333333333,0.4,0.2,7.0,W
+2009-08-06,Home,il Macc'bi Netanya,Other_Team,,0.6666666666666666,0.4,0.2,7.0,W
+2009-08-20,Home,ee Levadia,Other_Team,,1.0,0.6,0.2,14.0,W
+2009-08-27,Away,ee Levadia,Other_Team,,1.0,0.8,0.0,7.0,D
+2009-09-17,Away,gr Panathinaikos,Other_Team,,0.6666666666666666,0.8,0.0,21.0,W
+2009-10-01,Home,at Sturm Graz,Other_Team,,0.6666666666666666,0.8,0.0,14.0,D
+2009-10-22,Home,ro D'mo București,Other_Team,,0.3333333333333333,0.6,0.0,21.0,W
+2009-11-05,Away,ro D'mo București,Other_Team,,0.6666666666666666,0.6,0.0,14.0,W
+2009-12-03,Home,gr Panathinaikos,Other_Team,,0.6666666666666666,0.6,0.0,21.0,W
+2009-12-16,Away,at Sturm Graz,Other_Team,,1.0,0.8,0.0,13.0,L
+2010-02-18,Away,es Atlético Madrid,Other_Team,,0.6666666666666666,0.6,0.2,21.0,D
+2010-02-25,Home,es Atlético Madrid,Other_Team,,0.3333333333333333,0.6,0.2,7.0,L
+2010-07-29,Home,rs OFK Beograd,Other_Team,,0.0,0.4,0.4,21.0,D
+2010-08-05,Away,rs OFK Beograd,Other_Team,,0.0,0.2,0.4,7.0,W
+2010-08-19,Home,ua Karpaty Lviv,Other_Team,,0.3333333333333333,0.2,0.4,14.0,D
+2010-08-26,Away,ua Karpaty Lviv,Other_Team,,0.3333333333333333,0.2,0.2,7.0,D
+2013-08-19,Home,Gaziantepspor,Other_Team,,0.3333333333333333,0.2,0.2,21.0,W
+2013-08-25,Away,Bursaspor,Other_Team,,0.3333333333333333,0.4,0.0,6.0,D
+2013-08-30,Away,Eskişehirspor,Other_Team,,0.3333333333333333,0.4,0.0,5.0,D
+2013-09-13,Home,Antalyaspor,Other_Team,,0.3333333333333333,0.2,0.0,14.0,D
+2013-09-22,Away,Beşiktaş,Big_Rival,,0.0,0.2,0.0,9.0,W
+2013-09-28,Home,Rizespor,Other_Team,,0.3333333333333333,0.4,0.0,6.0,D
+2013-10-06,Away,Akhisarspor,Other_Team,,0.3333333333333333,0.2,0.0,8.0,L
+2013-10-19,Home,Karabükspor,Other_Team,,0.3333333333333333,0.2,0.2,13.0,W
+2013-10-27,Away,Kayserispor,Other_Team,,0.3333333333333333,0.4,0.2,8.0,W
+2013-11-01,Home,Konyaspor,Other_Team,,0.6666666666666666,0.6,0.2,5.0,W
+2013-11-10,Away,Fenerbahçe,Big_Rival,,1.0,0.6,0.2,9.0,L
+2013-11-23,Home,Sivasspor,Other_Team,,0.6666666666666666,0.6,0.4,13.0,W
+2013-12-01,Away,Kasımpaşa,Other_Team,,0.6666666666666666,0.8,0.2,8.0,D
+2013-12-06,Home,Elazığspor,Other_Team,,0.3333333333333333,0.6,0.2,5.0,W
+2013-12-15,Away,Gençlerbirliği,Other_Team,,0.6666666666666666,0.6,0.2,9.0,D
+2013-12-22,Home,Trabzonspor,Big_Rival,,0.3333333333333333,0.4,0.2,7.0,W
+2013-12-28,Away,Kayseri Erciyes,Other_Team,,0.6666666666666666,0.6,0.0,6.0,W
+2014-01-26,Away,Gaziantepspor,Other_Team,,0.6666666666666666,0.6,0.0,21.0,D
+2014-02-02,Home,Bursaspor,Other_Team,,0.6666666666666666,0.6,0.0,7.0,W
+2014-02-08,Home,Eskişehirspor,Other_Team,,0.6666666666666666,0.6,0.0,6.0,W
+2014-02-17,Away,Antalyaspor,Other_Team,,0.6666666666666666,0.8,0.0,9.0,D
+2014-02-22,Home,Beşiktaş,Big_Rival,,0.6666666666666666,0.6,0.0,5.0,W
+2014-03-02,Away,Rizespor,Other_Team,,0.6666666666666666,0.6,0.0,8.0,D
+2014-03-08,Home,Akhisarspor,Other_Team,,0.3333333333333333,0.6,0.0,6.0,W
+2014-03-14,Away,Karabükspor,Other_Team,,0.6666666666666666,0.6,0.0,6.0,D
+2014-03-22,Home,Kayserispor,Other_Team,,0.3333333333333333,0.4,0.0,8.0,L
+2014-03-29,Away,Konyaspor,Other_Team,,0.3333333333333333,0.4,0.2,7.0,D
+2014-04-06,Home,Fenerbahçe,Big_Rival,,0.0,0.2,0.2,8.0,W
+2014-04-12,Away,Sivasspor,Other_Team,,0.3333333333333333,0.4,0.2,6.0,L
+2014-04-19,Home,Kasımpaşa,Other_Team,,0.3333333333333333,0.2,0.4,7.0,L
+2014-04-27,Away,Elazığspor,Other_Team,,0.3333333333333333,0.2,0.6,8.0,W
+2014-05-03,Home,Gençlerbirliği,Other_Team,,0.3333333333333333,0.4,0.4,6.0,W
+2014-05-11,Away,Trabzonspor,Big_Rival,,0.6666666666666666,0.6,0.4,8.0,W
+2014-05-17,Home,Kayseri Erciyes,Other_Team,,1.0,0.6,0.4,6.0,W
+2014-08-30,Away,Bursaspor,Other_Team,,1.0,0.8,0.2,21.0,W
+2014-09-13,Home,Eskişehirspor,Other_Team,,1.0,1.0,0.0,14.0,D
+2014-09-20,Away,Balıkesirspor,Other_Team,,0.6666666666666666,0.8,0.0,7.0,L
+2014-09-26,Home,Sivasspor,Other_Team,,0.3333333333333333,0.6,0.2,6.0,W
+2014-10-04,Away,Kayseri Erciyes,Other_Team,,0.3333333333333333,0.6,0.2,8.0,W
+2014-10-26,Away,Başakşehir,Big_Rival,,0.6666666666666666,0.6,0.2,21.0,L
+2014-10-31,Home,Kasımpaşa,Other_Team,,0.6666666666666666,0.4,0.4,5.0,W
+2014-11-08,Away,Karabükspor,Other_Team,,0.6666666666666666,0.6,0.4,8.0,W
+2014-11-22,Home,Trabzonspor,Big_Rival,,0.6666666666666666,0.8,0.2,14.0,L
+2014-11-29,Away,Gaziantepspor,Other_Team,,0.6666666666666666,0.6,0.4,7.0,W
+2014-12-06,Home,Akhisarspor,Other_Team,,0.6666666666666666,0.6,0.4,7.0,W
+2014-12-13,Away,Konyaspor,Other_Team,,0.6666666666666666,0.8,0.2,7.0,W
+2014-12-20,Home,Mersin İY,Other_Team,,1.0,0.8,0.2,7.0,W
+2014-12-26,Away,Gençlerbirliği,Other_Team,,1.0,0.8,0.2,6.0,D
+2015-01-04,Away,Beşiktaş,Big_Rival,,0.6666666666666666,0.8,0.0,9.0,W
+2015-01-25,Home,Rizespor,Other_Team,,0.6666666666666666,0.8,0.0,21.0,W
+2015-02-01,Home,Bursaspor,Other_Team,,0.6666666666666666,0.8,0.0,7.0,D
+2015-02-09,Away,Eskişehirspor,Other_Team,,0.6666666666666666,0.6,0.0,8.0,W
+2015-02-16,Home,Balıkesirspor,Other_Team,,0.6666666666666666,0.6,0.0,7.0,W
+2015-02-21,Away,Sivasspor,Other_Team,,0.6666666666666666,0.8,0.0,5.0,W
+2015-02-27,Home,Kayseri Erciyes,Other_Team,,1.0,0.8,0.0,6.0,W
+2015-03-08,Away,Fenerbahçe,Big_Rival,,1.0,0.8,0.0,9.0,L
+2015-03-14,Home,Başakşehir,Big_Rival,,0.6666666666666666,0.8,0.2,6.0,D
+2015-03-21,Away,Kasımpaşa,Other_Team,,0.3333333333333333,0.6,0.2,7.0,W
+2015-04-05,Home,Karabükspor,Other_Team,,0.3333333333333333,0.6,0.2,15.0,W
+2015-04-19,Away,Trabzonspor,Big_Rival,,0.6666666666666666,0.6,0.2,14.0,L
+2015-04-26,Home,Gaziantepspor,Other_Team,,0.6666666666666666,0.4,0.4,7.0,W
+2015-05-04,Away,Akhisarspor,Other_Team,,0.6666666666666666,0.6,0.2,8.0,W
+2015-05-08,Home,Konyaspor,Other_Team,,0.6666666666666666,0.8,0.2,4.0,W
+2015-05-12,Away,Mersin İY,Other_Team,,1.0,0.8,0.2,4.0,W
+2015-05-16,Home,Gençlerbirliği,Other_Team,,1.0,0.8,0.2,4.0,W
+2015-05-24,Home,Beşiktaş,Big_Rival,,1.0,1.0,0.0,8.0,W
+2015-05-30,Away,Rizespor,Other_Team,,1.0,1.0,0.0,6.0,D
+2015-08-15,Away,Sivasspor,Other_Team,,0.6666666666666666,0.8,0.0,21.0,D
+2015-08-24,Home,Osmanlıspor,Other_Team,,0.3333333333333333,0.6,0.0,9.0,L
+2015-08-29,Away,Konyaspor,Other_Team,,0.0,0.4,0.2,5.0,W
+2015-09-12,Home,Mersin İY,Other_Team,,0.3333333333333333,0.4,0.2,14.0,D
+2015-09-19,Away,Trabzonspor,Big_Rival,,0.3333333333333333,0.2,0.2,7.0,W
+2015-09-26,Home,Gaziantepspor,Other_Team,,0.6666666666666666,0.4,0.2,7.0,W
+2015-10-03,Away,Başakşehir,Big_Rival,,0.6666666666666666,0.6,0.2,7.0,W
+2015-10-17,Home,Gençlerbirliği,Other_Team,,1.0,0.8,0.0,14.0,W
+2015-10-25,Away,Fenerbahçe,Big_Rival,,1.0,0.8,0.0,8.0,D
+2015-10-29,Home,Eskişehirspor,Other_Team,,0.6666666666666666,0.8,0.0,4.0,W
+2015-11-07,Away,Rizespor,Other_Team,,0.6666666666666666,0.8,0.0,9.0,L
+2015-11-21,Home,Antalyaspor,Other_Team,,0.3333333333333333,0.6,0.2,14.0,D
+2015-11-29,Away,Kasımpaşa,Other_Team,,0.3333333333333333,0.4,0.2,8.0,D
+2015-12-04,Home,Bursaspor,Other_Team,,0.0,0.2,0.2,5.0,W
+2015-12-14,Away,Beşiktaş,Big_Rival,,0.3333333333333333,0.4,0.2,10.0,L
+2015-12-20,Home,Akhisarspor,Other_Team,,0.3333333333333333,0.2,0.4,6.0,W
+2015-12-27,Away,Kayserispor,Other_Team,,0.6666666666666666,0.4,0.2,7.0,D
+2016-02-06,Home,Konyaspor,Other_Team,,0.3333333333333333,0.4,0.2,21.0,D
+2016-02-13,Away,Mersin İY,Other_Team,,0.3333333333333333,0.4,0.2,7.0,L
+2016-02-21,Home,Trabzonspor,Big_Rival,,0.0,0.2,0.4,8.0,W
+2016-03-13,Away,Gençlerbirliği,Other_Team,,0.3333333333333333,0.4,0.2,21.0,D
+2016-04-02,Away,Eskişehirspor,Other_Team,,0.3333333333333333,0.2,0.2,20.0,L
+2016-04-09,Home,Rizespor,Other_Team,,0.3333333333333333,0.2,0.4,7.0,D
+2016-04-16,Away,Antalyaspor,Other_Team,,0.0,0.2,0.4,7.0,L
+2016-04-24,Home,Kasımpaşa,Other_Team,,0.0,0.2,0.4,8.0,W
+2016-04-29,Away,Bursaspor,Other_Team,,0.3333333333333333,0.2,0.4,5.0,D
+2016-05-08,Home,Beşiktaş,Big_Rival,,0.3333333333333333,0.2,0.4,9.0,L
+2016-05-15,Away,Akhisarspor,Other_Team,,0.3333333333333333,0.2,0.4,7.0,W
+2016-05-19,Home,Kayserispor,Other_Team,,0.3333333333333333,0.4,0.4,4.0,W
+2016-08-22,Home,Karabükspor,Other_Team,68.0,0.6666666666666666,0.6,0.2,21.0,W
+2016-08-27,Away,Akhisarspor,Other_Team,67.0,1.0,0.6,0.2,5.0,W
+2016-09-10,Away,Kayserispor,Other_Team,64.0,1.0,0.8,0.2,14.0,D
+2016-09-17,Home,Rizespor,Other_Team,66.0,0.6666666666666666,0.8,0.0,7.0,W
+2016-09-24,Away,Beşiktaş,Big_Rival,44.0,0.6666666666666666,0.8,0.0,7.0,D
+2016-10-02,Home,Antalyaspor,Other_Team,66.0,0.3333333333333333,0.6,0.0,8.0,W
+2016-10-15,Away,Gençlerbirliği,Other_Team,57.0,0.6666666666666666,0.6,0.0,13.0,W
+2016-10-22,Home,Trabzonspor,Big_Rival,72.0,0.6666666666666666,0.6,0.0,7.0,L
+2016-10-29,Away,Adanaspor,Other_Team,65.0,0.6666666666666666,0.6,0.2,7.0,W
+2016-11-04,Home,Başakşehir,Big_Rival,62.0,0.6666666666666666,0.6,0.2,6.0,L
+2016-11-20,Away,Fenerbahçe,Big_Rival,57.0,0.3333333333333333,0.6,0.4,16.0,L
+2016-11-25,Home,Bursaspor,Other_Team,65.0,0.3333333333333333,0.4,0.6,5.0,W
+2016-12-04,Away,Kasımpaşa,Other_Team,65.0,0.3333333333333333,0.4,0.6,9.0,W
+2016-12-11,Home,Gaziantepspor,Other_Team,61.0,0.6666666666666666,0.6,0.4,7.0,W
+2016-12-18,Away,Osmanlıspor,Other_Team,49.0,1.0,0.6,0.4,7.0,D
+2016-12-25,Home,Alanyaspor,Other_Team,63.0,0.6666666666666666,0.6,0.2,7.0,W
+2017-01-14,Away,Konyaspor,Other_Team,61.0,0.6666666666666666,0.8,0.0,20.0,W
+2017-01-21,Away,Karabükspor,Other_Team,64.0,0.6666666666666666,0.8,0.0,7.0,L
+2017-01-28,Home,Akhisarspor,Other_Team,66.0,0.6666666666666666,0.6,0.2,7.0,W
+2017-02-12,Home,Kayserispor,Other_Team,60.0,0.6666666666666666,0.6,0.2,15.0,L
+2017-02-18,Away,Rizespor,Other_Team,62.0,0.3333333333333333,0.6,0.4,6.0,D
+2017-02-27,Home,Beşiktaş,Big_Rival,52.0,0.3333333333333333,0.4,0.4,9.0,L
+2017-03-06,Away,Antalyaspor,Other_Team,62.0,0.0,0.2,0.6,7.0,W
+2017-03-11,Home,Gençlerbirliği,Other_Team,66.0,0.3333333333333333,0.4,0.4,5.0,W
+2017-03-18,Away,Trabzonspor,Big_Rival,59.0,0.6666666666666666,0.4,0.4,7.0,L
+2017-04-03,Home,Adanaspor,Other_Team,65.0,0.6666666666666666,0.4,0.4,16.0,W
+2017-04-10,Away,Başakşehir,Big_Rival,56.0,0.6666666666666666,0.6,0.4,7.0,L
+2017-04-23,Home,Fenerbahçe,Big_Rival,68.0,0.3333333333333333,0.6,0.4,13.0,L
+2017-05-01,Away,Bursaspor,Other_Team,70.0,0.3333333333333333,0.4,0.6,8.0,W
+2017-05-06,Home,Kasımpaşa,Other_Team,57.0,0.3333333333333333,0.4,0.6,5.0,L
+2017-05-14,Away,Gaziantepspor,Other_Team,69.0,0.3333333333333333,0.4,0.6,8.0,W
+2017-05-19,Home,Osmanlıspor,Other_Team,43.0,0.6666666666666666,0.4,0.6,5.0,W
+2017-05-29,Away,Alanyaspor,Other_Team,53.0,0.6666666666666666,0.6,0.4,10.0,W
+2017-06-03,Home,Konyaspor,Other_Team,52.0,1.0,0.8,0.2,5.0,W
+2017-08-14,Home,Kayserispor,Other_Team,63.0,1.0,0.8,0.2,21.0,W
+2017-08-25,Home,Sivasspor,Other_Team,64.0,1.0,1.0,0.0,11.0,W
+2017-09-24,Away,Bursaspor,Other_Team,67.0,1.0,1.0,0.0,21.0,W
+2017-09-30,Home,Karabükspor,Other_Team,60.0,1.0,1.0,0.0,6.0,W
+2017-10-22,Home,Fenerbahçe,Big_Rival,45.0,1.0,1.0,0.0,21.0,D
+2017-10-29,Away,Trabzonspor,Big_Rival,60.0,0.6666666666666666,0.8,0.0,7.0,L
+2017-11-03,Home,Gençlerbirliği,Other_Team,62.0,0.3333333333333333,0.6,0.2,5.0,W
+2017-11-18,Away,Başakşehir,Big_Rival,56.0,0.3333333333333333,0.6,0.2,15.0,L
+2017-11-25,Home,Alanyaspor,Other_Team,65.0,0.3333333333333333,0.4,0.4,7.0,W
+2017-12-02,Away,Beşiktaş,Big_Rival,41.0,0.6666666666666666,0.4,0.4,7.0,L
+2017-12-17,Away,Y. Malatyaspor,Other_Team,63.0,0.3333333333333333,0.4,0.6,15.0,L
+2017-12-24,Home,Göztepe,Other_Team,55.0,0.3333333333333333,0.4,0.6,7.0,W
+2018-01-22,Away,Kayserispor,Other_Team,43.0,0.3333333333333333,0.4,0.6,21.0,W
+2018-01-27,Home,Osmanlıspor,Other_Team,62.0,0.6666666666666666,0.6,0.4,5.0,W
+2018-02-04,Away,Sivasspor,Other_Team,50.0,1.0,0.6,0.4,8.0,L
+2018-02-12,Home,Antalyaspor,Other_Team,46.0,0.6666666666666666,0.6,0.4,8.0,W
+2018-02-18,Away,Kasımpaşa,Other_Team,54.0,0.6666666666666666,0.8,0.2,6.0,L
+2018-02-23,Home,Bursaspor,Other_Team,68.0,0.3333333333333333,0.6,0.4,5.0,W
+2018-03-03,Away,Karabükspor,Other_Team,66.0,0.6666666666666666,0.6,0.4,8.0,W
+2018-03-11,Home,Konyaspor,Other_Team,71.0,0.6666666666666666,0.6,0.4,8.0,W
+2018-04-09,Away,Gençlerbirliği,Other_Team,76.0,1.0,0.8,0.2,21.0,L
+2018-04-15,Home,Başakşehir,Big_Rival,55.0,0.6666666666666666,0.6,0.4,6.0,W
+2018-04-21,Away,Alanyaspor,Other_Team,62.0,0.6666666666666666,0.8,0.2,6.0,W
+2018-04-29,Home,Beşiktaş,Big_Rival,48.0,0.6666666666666666,0.8,0.2,8.0,W
+2018-05-06,Away,Akhisarspor,Other_Team,36.0,1.0,0.8,0.2,7.0,W
+2018-05-12,Home,Y. Malatyaspor,Other_Team,55.0,1.0,0.8,0.2,6.0,W
+2018-05-19,Away,Göztepe,Other_Team,49.0,1.0,1.0,0.0,7.0,W
+2018-08-10,Away,Ankaragücü,Other_Team,46.0,1.0,1.0,0.0,21.0,W
+2018-08-19,Home,Göztepe,Other_Team,55.0,1.0,1.0,0.0,9.0,W
+2018-08-27,Home,Alanyaspor,Other_Team,60.0,1.0,1.0,0.0,8.0,W
+2018-09-01,Away,Trabzonspor,Big_Rival,38.0,1.0,1.0,0.0,5.0,L
+2018-09-14,Home,Kasımpaşa,Other_Team,52.0,0.6666666666666666,0.8,0.2,13.0,W
+2018-09-23,Away,Akhisarspor,Other_Team,65.0,0.6666666666666666,0.8,0.2,9.0,L
+2018-09-28,Home,BB Erzurumspor,Other_Team,61.0,0.3333333333333333,0.6,0.4,5.0,W
+2018-10-06,Away,Antalyaspor,Other_Team,68.0,0.6666666666666666,0.6,0.4,8.0,W
+2018-10-19,Home,Bursaspor,Other_Team,66.0,0.6666666666666666,0.6,0.4,13.0,D
+2018-10-28,Away,Y. Malatyaspor,Other_Team,58.0,0.6666666666666666,0.6,0.2,9.0,L
+2018-11-02,Home,Fenerbahçe,Big_Rival,62.0,0.3333333333333333,0.4,0.4,5.0,D
+2018-11-10,Away,Kayserispor,Other_Team,49.0,0.0,0.4,0.2,8.0,W
+2018-11-23,Home,Konyaspor,Other_Team,62.0,0.3333333333333333,0.4,0.2,13.0,D
+2018-12-08,Home,Rizespor,Other_Team,56.0,0.3333333333333333,0.2,0.2,15.0,D
+2018-12-15,Away,Başakşehir,Big_Rival,44.0,0.3333333333333333,0.2,0.2,7.0,D
+2018-12-23,Home,Sivasspor,Other_Team,52.0,0.0,0.2,0.0,8.0,W
+2019-01-19,Home,Ankaragücü,Other_Team,66.0,0.3333333333333333,0.4,0.0,21.0,W
+2019-01-26,Away,Göztepe,Other_Team,55.0,0.6666666666666666,0.4,0.0,7.0,W
+2019-02-02,Away,Alanyaspor,Other_Team,55.0,1.0,0.6,0.0,7.0,D
+2019-02-10,Home,Trabzonspor,Big_Rival,62.0,0.6666666666666666,0.6,0.0,8.0,W
+2019-02-17,Away,Kasımpaşa,Other_Team,65.0,0.6666666666666666,0.8,0.0,7.0,W
+2019-03-03,Away,BB Erzurumspor,Other_Team,53.0,0.6666666666666666,0.8,0.0,14.0,D
+2019-03-11,Home,Antalyaspor,Other_Team,59.0,0.6666666666666666,0.6,0.0,8.0,W
+2019-03-17,Away,Bursaspor,Other_Team,56.0,0.6666666666666666,0.6,0.0,6.0,W
+2019-04-06,Home,Y. Malatyaspor,Other_Team,67.0,0.6666666666666666,0.8,0.0,20.0,W
+2019-04-14,Away,Fenerbahçe,Big_Rival,63.0,1.0,0.8,0.0,8.0,D
+2019-04-20,Home,Kayserispor,Other_Team,74.0,0.6666666666666666,0.6,0.0,6.0,W
+2019-04-29,Away,Konyaspor,Other_Team,66.0,0.6666666666666666,0.8,0.0,9.0,D
+2019-05-05,Home,Beşiktaş,Big_Rival,45.0,0.3333333333333333,0.6,0.0,6.0,W
+2019-05-19,Home,Başakşehir,Big_Rival,51.0,0.6666666666666666,0.6,0.0,14.0,W
+2019-05-24,Away,Sivasspor,Other_Team,54.0,0.6666666666666666,0.6,0.0,5.0,L
+2019-08-25,Home,Konyaspor,Other_Team,60.0,0.6666666666666666,0.6,0.2,21.0,D
+2019-08-30,Away,Kayserispor,Other_Team,64.0,0.3333333333333333,0.4,0.2,5.0,W
+2019-09-13,Home,Kasımpaşa,Other_Team,62.0,0.3333333333333333,0.6,0.2,14.0,W
+2019-09-22,Away,Y. Malatyaspor,Other_Team,49.0,0.6666666666666666,0.6,0.2,9.0,D
+2019-09-28,Home,Fenerbahçe,Big_Rival,52.0,0.6666666666666666,0.4,0.2,6.0,D
+2019-10-05,Away,Gençlerbirliği,Other_Team,70.0,0.3333333333333333,0.4,0.0,7.0,D
+2019-10-18,Home,Sivasspor,Other_Team,67.0,0.0,0.4,0.0,13.0,W
+2019-10-27,Away,Beşiktaş,Big_Rival,58.0,0.3333333333333333,0.4,0.0,9.0,L
+2019-11-01,Home,Rizespor,Other_Team,66.0,0.3333333333333333,0.2,0.2,5.0,W
+2019-11-09,Away,Gaziantep,Other_Team,46.0,0.6666666666666666,0.4,0.2,8.0,W
+2019-11-22,Home,Başakşehir,Big_Rival,55.0,0.6666666666666666,0.6,0.2,13.0,L
+2019-12-01,Away,Trabzonspor,Big_Rival,60.0,0.6666666666666666,0.6,0.4,9.0,D
+2019-12-07,Home,Alanyaspor,Other_Team,58.0,0.3333333333333333,0.4,0.4,6.0,W
+2019-12-14,Home,Ankaragücü,Other_Team,74.0,0.3333333333333333,0.6,0.2,7.0,D
+2019-12-21,Away,Göztepe,Other_Team,57.0,0.3333333333333333,0.4,0.2,7.0,L
+2019-12-28,Home,Antalyaspor,Other_Team,65.0,0.3333333333333333,0.2,0.4,7.0,W
+2020-01-19,Home,Denizlispor,Other_Team,66.0,0.3333333333333333,0.4,0.2,21.0,W
+2020-01-26,Away,Konyaspor,Other_Team,58.0,0.6666666666666666,0.6,0.2,7.0,W
+2020-02-02,Home,Kayserispor,Other_Team,62.0,1.0,0.6,0.2,7.0,W
+2020-02-09,Away,Kasımpaşa,Other_Team,60.0,1.0,0.8,0.2,7.0,W
+2020-02-16,Home,Y. Malatyaspor,Other_Team,58.0,1.0,1.0,0.0,7.0,W
+2020-02-23,Away,Fenerbahçe,Big_Rival,45.0,1.0,1.0,0.0,7.0,W
+2020-03-01,Home,Gençlerbirliği,Other_Team,61.0,1.0,1.0,0.0,7.0,W
+2020-03-08,Away,Sivasspor,Other_Team,63.0,1.0,1.0,0.0,7.0,D
+2020-03-15,Home,Beşiktaş,Big_Rival,61.0,0.6666666666666666,0.8,0.0,7.0,D
+2020-06-14,Away,Rizespor,Other_Team,68.0,0.3333333333333333,0.6,0.0,21.0,L
+2020-06-21,Home,Gaziantep,Other_Team,63.0,0.0,0.4,0.2,7.0,D
+2020-06-28,Away,Başakşehir,Big_Rival,63.0,0.0,0.2,0.2,7.0,D
+2020-07-05,Home,Trabzonspor,Big_Rival,45.0,0.0,0.0,0.2,7.0,L
+2020-07-08,Away,Alanyaspor,Other_Team,68.0,0.0,0.0,0.4,3.0,L
+2020-07-12,Away,Ankaragücü,Other_Team,70.0,0.0,0.0,0.6,4.0,L
+2020-07-18,Home,Göztepe,Other_Team,55.0,0.0,0.0,0.6,6.0,W
+2020-07-24,Away,Antalyaspor,Other_Team,57.0,0.3333333333333333,0.2,0.6,6.0,D
+2020-09-12,Home,Gaziantep,Other_Team,60.0,0.3333333333333333,0.2,0.6,21.0,W
+2020-09-17,Away,az Neftçi,Other_Team,,0.6666666666666666,0.4,0.4,5.0,W
+2020-09-20,Away,Başakşehir,Big_Rival,43.0,0.6666666666666666,0.6,0.2,3.0,W
+2020-09-24,Home,hr Hajduk Split,Other_Team,,1.0,0.8,0.0,4.0,W
+2020-09-27,Home,Fenerbahçe,Big_Rival,59.0,1.0,0.8,0.0,3.0,D
+2020-10-01,Away,sct Rangers,Other_Team,50.0,0.6666666666666666,0.8,0.0,4.0,L
+2020-10-04,Away,Kasımpaşa,Other_Team,59.0,0.3333333333333333,0.6,0.2,3.0,L
+2020-10-19,Home,Alanyaspor,Other_Team,42.0,0.0,0.4,0.4,15.0,L
+2020-10-24,Away,Erzurum BB,Other_Team,55.0,0.0,0.2,0.6,5.0,W
+2020-10-31,Home,Ankaragücü,Other_Team,62.0,0.3333333333333333,0.2,0.6,7.0,W
+2020-11-08,Away,Sivasspor,Other_Team,57.0,0.6666666666666666,0.4,0.6,8.0,W
+2020-11-23,Home,Kayserispor,Other_Team,72.0,1.0,0.6,0.4,15.0,D
+2020-11-28,Away,Rizespor,Other_Team,55.0,0.6666666666666666,0.6,0.2,5.0,W
+2020-12-05,Home,Hatayspor,Other_Team,61.0,0.6666666666666666,0.8,0.0,7.0,W
+2020-12-18,Away,Karagümrük,Other_Team,60.0,0.6666666666666666,0.8,0.0,13.0,L
+2020-12-22,Home,Göztepe,Other_Team,61.0,0.6666666666666666,0.6,0.2,4.0,W
+2020-12-26,Away,Trabzonspor,Big_Rival,53.0,0.6666666666666666,0.6,0.2,4.0,W
+2021-01-02,Home,Antalyaspor,Other_Team,66.0,0.6666666666666666,0.8,0.2,7.0,D
+2021-01-05,Away,Konyaspor,Other_Team,57.0,0.6666666666666666,0.6,0.2,3.0,L
+2021-01-09,Home,Gençlerbirliği,Other_Team,59.0,0.3333333333333333,0.4,0.4,4.0,W
+2021-01-17,Away,Beşiktaş,Big_Rival,41.0,0.3333333333333333,0.6,0.2,8.0,L
+2021-01-20,Home,Denizlispor,Other_Team,53.0,0.3333333333333333,0.4,0.4,3.0,W
+2021-01-24,Away,Y. Malatyaspor,Other_Team,66.0,0.6666666666666666,0.4,0.4,4.0,W
+2021-01-29,Away,Gaziantep,Other_Team,53.0,0.6666666666666666,0.6,0.4,5.0,W
+2021-02-02,Home,Başakşehir,Big_Rival,55.0,1.0,0.8,0.2,4.0,W
+2021-02-06,Away,Fenerbahçe,Big_Rival,51.0,1.0,0.8,0.2,4.0,W
+2021-02-14,Home,Kasımpaşa,Other_Team,52.0,1.0,1.0,0.0,8.0,W
+2021-02-20,Away,Alanyaspor,Other_Team,28.0,1.0,1.0,0.0,6.0,W
+2021-02-27,Home,Erzurum BB,Other_Team,66.0,1.0,1.0,0.0,7.0,W
+2021-03-03,Away,Ankaragücü,Other_Team,67.0,1.0,1.0,0.0,4.0,L
+2021-03-07,Home,Sivasspor,Other_Team,66.0,0.6666666666666666,0.8,0.2,4.0,D
+2021-03-13,Away,Kayserispor,Other_Team,63.0,0.3333333333333333,0.6,0.2,6.0,W
+2021-03-19,Home,Rizespor,Other_Team,62.0,0.3333333333333333,0.6,0.2,6.0,L
+2021-04-03,Away,Hatayspor,Other_Team,63.0,0.3333333333333333,0.4,0.4,15.0,L
+2021-04-10,Home,Karagümrük,Other_Team,47.0,0.3333333333333333,0.2,0.6,7.0,D
+2021-04-17,Away,Göztepe,Other_Team,58.0,0.0,0.2,0.4,7.0,W
+2021-04-21,Home,Trabzonspor,Big_Rival,53.0,0.3333333333333333,0.4,0.4,4.0,D
+2021-04-24,Away,Antalyaspor,Other_Team,74.0,0.3333333333333333,0.2,0.4,3.0,W
+2021-04-28,Home,Konyaspor,Other_Team,69.0,0.6666666666666666,0.4,0.2,4.0,W
+2021-05-02,Away,Gençlerbirliği,Other_Team,64.0,0.6666666666666666,0.6,0.0,4.0,W
+2021-05-08,Home,Beşiktaş,Big_Rival,40.0,1.0,0.8,0.0,6.0,W
+2021-05-11,Away,Denizlispor,Other_Team,57.0,1.0,0.8,0.0,3.0,W
+2021-05-15,Home,Y. Malatyaspor,Other_Team,68.0,1.0,1.0,0.0,4.0,W
+2021-08-16,Away,Giresunspor,Other_Team,64.0,1.0,1.0,0.0,21.0,W
+2021-08-23,Home,Hatayspor,Other_Team,61.0,1.0,1.0,0.0,7.0,W
+2021-08-29,Away,Kasımpaşa,Other_Team,53.0,1.0,1.0,0.0,6.0,D
+2021-09-12,Away,Trabzonspor,Big_Rival,38.0,0.6666666666666666,0.8,0.0,14.0,D
+2021-09-19,Home,Alanyaspor,Other_Team,59.0,0.3333333333333333,0.6,0.0,7.0,L
+2021-09-22,Away,Kayserispor,Other_Team,63.0,0.0,0.4,0.2,3.0,L
+2021-09-26,Home,Göztepe,Other_Team,56.0,0.0,0.2,0.4,4.0,W
+2021-10-03,Away,Rizespor,Other_Team,64.0,0.3333333333333333,0.2,0.4,7.0,W
+2021-10-17,Home,Konyaspor,Other_Team,44.0,0.6666666666666666,0.4,0.4,14.0,W
+2021-10-25,Away,Beşiktaş,Big_Rival,41.0,1.0,0.6,0.4,8.0,L
+2021-10-31,Home,Gaziantep,Other_Team,58.0,0.6666666666666666,0.6,0.4,6.0,W
+2021-11-07,Away,Karagümrük,Other_Team,54.0,0.6666666666666666,0.8,0.2,7.0,D
+2021-11-21,Home,Fenerbahçe,Big_Rival,58.0,0.3333333333333333,0.6,0.2,14.0,L
+2021-11-28,Away,Y. Malatyaspor,Other_Team,64.0,0.3333333333333333,0.4,0.4,7.0,D
+2021-12-04,Home,Altay,Other_Team,65.0,0.0,0.2,0.4,6.0,D
+2021-12-13,Away,Sivasspor,Other_Team,65.0,0.0,0.2,0.2,9.0,L
+2021-12-18,Home,Başakşehir,Big_Rival,58.0,0.0,0.0,0.4,5.0,D
+2021-12-21,Away,Adana Dem.,Other_Team,63.0,0.0,0.0,0.4,3.0,L
+2021-12-25,Home,Antalyaspor,Other_Team,50.0,0.0,0.0,0.4,4.0,W
+2022-01-08,Home,Giresunspor,Other_Team,63.0,0.3333333333333333,0.2,0.4,14.0,L
+2022-01-16,Away,Hatayspor,Other_Team,59.0,0.3333333333333333,0.2,0.6,8.0,L
+2022-01-20,Home,Kasımpaşa,Other_Team,56.0,0.3333333333333333,0.2,0.6,4.0,L
+2022-01-23,Home,Trabzonspor,Big_Rival,52.0,0.0,0.2,0.8,3.0,L
+2022-02-06,Away,Alanyaspor,Other_Team,42.0,0.0,0.2,0.8,14.0,D
+2022-02-12,Home,Kayserispor,Other_Team,62.0,0.0,0.0,0.8,6.0,D
+2022-02-21,Away,Göztepe,Other_Team,41.0,0.0,0.0,0.6,9.0,W
+2022-02-27,Home,Rizespor,Other_Team,55.0,0.3333333333333333,0.2,0.4,6.0,W
+2022-03-05,Away,Konyaspor,Other_Team,55.0,0.6666666666666666,0.4,0.2,6.0,L
+2022-03-14,Home,Beşiktaş,Big_Rival,44.0,0.6666666666666666,0.4,0.2,9.0,W
+2022-03-20,Away,Gaziantep,Other_Team,54.0,0.6666666666666666,0.6,0.2,6.0,L
+2022-04-02,Home,Karagümrük,Other_Team,50.0,0.3333333333333333,0.6,0.4,13.0,W
+2022-04-10,Away,Fenerbahçe,Big_Rival,48.0,0.6666666666666666,0.6,0.4,8.0,L
+2022-04-18,Home,Y. Malatyaspor,Other_Team,66.0,0.3333333333333333,0.4,0.6,8.0,W
+2022-04-24,Away,Altay,Other_Team,56.0,0.6666666666666666,0.6,0.4,6.0,W
+2022-05-01,Home,Sivasspor,Other_Team,55.0,0.6666666666666666,0.6,0.4,7.0,L
+2022-05-07,Away,Başakşehir,Big_Rival,42.0,0.6666666666666666,0.6,0.4,6.0,D
+2022-05-16,Home,Adana Dem.,Other_Team,52.0,0.3333333333333333,0.4,0.4,9.0,W
+2022-05-20,Away,Antalyaspor,Other_Team,58.0,0.3333333333333333,0.6,0.2,4.0,D
+2022-08-07,Away,Antalyaspor,Other_Team,56.0,0.3333333333333333,0.4,0.2,21.0,W
+2022-08-19,Away,Ümraniyespor,Other_Team,60.0,0.6666666666666666,0.4,0.2,12.0,W
+2022-08-28,Away,Trabzonspor,Big_Rival,57.0,0.6666666666666666,0.6,0.0,9.0,D
+2022-09-11,Away,Kasımpaşa,Other_Team,63.0,0.6666666666666666,0.6,0.0,14.0,W
+2022-09-16,Home,Konyaspor,Other_Team,55.0,0.6666666666666666,0.6,0.0,5.0,W
+2022-10-01,Away,Adana Dem.,Other_Team,55.0,0.6666666666666666,0.8,0.0,15.0,D
+2022-10-15,Away,Kayserispor,Other_Team,61.0,0.6666666666666666,0.6,0.0,14.0,L
+2022-10-23,Home,Alanyaspor,Other_Team,34.0,0.3333333333333333,0.4,0.2,8.0,D
+2022-10-28,Away,Karagümrük,Other_Team,70.0,0.0,0.4,0.2,5.0,W
+2022-11-05,Home,Beşiktaş,Big_Rival,54.0,0.3333333333333333,0.4,0.2,8.0,W
+2022-11-12,Away,Başakşehir,Big_Rival,40.0,0.6666666666666666,0.4,0.2,7.0,W
+2022-12-25,Home,İstanbulspor,Other_Team,48.0,1.0,0.6,0.2,21.0,W
+2022-12-29,Away,Sivasspor,Other_Team,53.0,1.0,0.8,0.0,4.0,W
+2023-01-04,Home,Ankaragücü,Other_Team,44.0,1.0,1.0,0.0,6.0,W
+2023-01-08,Away,Fenerbahçe,Big_Rival,37.0,1.0,1.0,0.0,4.0,W
+2023-01-13,Home,Hatayspor,Other_Team,66.0,1.0,1.0,0.0,5.0,W
+2023-01-21,Home,Antalyaspor,Other_Team,60.0,1.0,1.0,0.0,8.0,W
+2023-01-28,Away,Giresunspor,Other_Team,57.0,1.0,1.0,0.0,7.0,W
+2023-02-05,Home,Trabzonspor,Big_Rival,53.0,1.0,1.0,0.0,8.0,W
+2023-03-05,Away,Gaziantep,Other_Team,,1.0,1.0,0.0,21.0,W
+2023-03-11,Home,Kasımpaşa,Other_Team,69.0,1.0,1.0,0.0,6.0,W
+2023-03-17,Away,Konyaspor,Other_Team,64.0,1.0,1.0,0.0,6.0,L
+2023-04-01,Home,Adana Dem.,Other_Team,59.0,0.6666666666666666,0.8,0.2,15.0,W
+2023-04-14,Home,Kayserispor,Other_Team,66.0,0.6666666666666666,0.8,0.2,13.0,W
+2023-04-18,Away,Alanyaspor,Other_Team,56.0,0.6666666666666666,0.8,0.2,4.0,W
+2023-04-30,Away,Beşiktaş,Big_Rival,55.0,1.0,0.8,0.2,12.0,L
+2023-05-08,Home,Başakşehir,Big_Rival,60.0,0.6666666666666666,0.6,0.4,8.0,W
+2023-05-16,Away,İstanbulspor,Other_Team,57.0,0.6666666666666666,0.8,0.2,8.0,W
+2023-05-20,Home,Sivasspor,Other_Team,65.0,0.6666666666666666,0.8,0.2,4.0,W
+2023-05-30,Away,Ankaragücü,Other_Team,53.0,1.0,0.8,0.2,10.0,W
+2023-06-04,Home,Fenerbahçe,Big_Rival,52.0,1.0,0.8,0.2,5.0,W
+2023-06-07,Away,Hatayspor,Other_Team,,1.0,1.0,0.0,3.0,W
+2023-08-12,Away,Kayserispor,Other_Team,62.0,1.0,1.0,0.0,21.0,D
+2023-08-19,Home,Trabzonspor,Big_Rival,52.0,0.6666666666666666,0.8,0.0,7.0,W
+2023-09-02,Away,Gaziantep,Other_Team,64.0,0.6666666666666666,0.8,0.0,14.0,W
+2023-09-16,Home,Samsunspor,Other_Team,59.0,0.6666666666666666,0.8,0.0,14.0,W
+2023-09-23,Away,Başakşehir,Big_Rival,59.0,1.0,0.8,0.0,7.0,W
+2023-09-26,Away,İstanbulspor,Other_Team,70.0,1.0,0.8,0.0,3.0,W
+2023-10-07,Away,Antalyaspor,Other_Team,58.0,1.0,1.0,0.0,11.0,W
+2023-10-28,Away,Rizespor,Other_Team,62.0,1.0,1.0,0.0,21.0,W
+2023-11-03,Home,Kasımpaşa,Other_Team,63.0,1.0,1.0,0.0,6.0,W
+2023-11-11,Away,Hatayspor,Other_Team,71.0,1.0,1.0,0.0,8.0,L
+2023-11-25,Home,Alanyaspor,Other_Team,63.0,0.6666666666666666,0.8,0.2,14.0,W
+2023-12-02,Away,Pendikspor,Other_Team,71.0,0.6666666666666666,0.8,0.2,7.0,W
+2023-12-08,Home,Adana Dem.,Other_Team,61.0,0.6666666666666666,0.8,0.2,6.0,W
+2023-12-20,Home,Karagümrük,Other_Team,54.0,1.0,0.8,0.2,12.0,W
+2023-12-24,Away,Fenerbahçe,Big_Rival,54.0,1.0,0.8,0.2,4.0,D
+2024-01-07,Home,Konyaspor,Other_Team,66.0,0.6666666666666666,0.8,0.0,14.0,W
+2024-01-11,Away,Sivasspor,Other_Team,63.0,0.6666666666666666,0.8,0.0,4.0,D
+2024-01-15,Home,Kayserispor,Other_Team,59.0,0.3333333333333333,0.6,0.0,4.0,W
+2024-01-21,Away,Trabzonspor,Big_Rival,52.0,0.6666666666666666,0.6,0.0,6.0,W
+2024-01-25,Home,İstanbulspor,Other_Team,67.0,0.6666666666666666,0.6,0.0,4.0,W
+2024-01-29,Home,Gaziantep,Other_Team,76.0,1.0,0.8,0.0,4.0,W
+2024-02-02,Away,Samsunspor,Other_Team,55.0,1.0,0.8,0.0,4.0,W
+2024-02-10,Home,Başakşehir,Big_Rival,53.0,1.0,1.0,0.0,8.0,W
+2024-02-18,Away,Ankaragücü,Other_Team,61.0,1.0,1.0,0.0,8.0,W
+2024-02-26,Home,Antalyaspor,Other_Team,53.0,1.0,1.0,0.0,8.0,W
+2024-03-03,Away,Beşiktaş,Big_Rival,52.0,1.0,1.0,0.0,6.0,W
+2024-03-08,Home,Rizespor,Other_Team,60.0,1.0,1.0,0.0,5.0,W
+2024-03-17,Away,Kasımpaşa,Other_Team,60.0,1.0,1.0,0.0,9.0,W
+2024-04-02,Home,Hatayspor,Other_Team,58.0,1.0,1.0,0.0,16.0,W
+2024-04-15,Away,Alanyaspor,Other_Team,55.0,1.0,1.0,0.0,13.0,W
+2024-04-21,Home,Pendikspor,Other_Team,55.0,1.0,1.0,0.0,6.0,W
+2024-04-26,Away,Adana Dem.,Other_Team,60.0,1.0,1.0,0.0,5.0,W
+2024-05-05,Home,Sivasspor,Other_Team,69.0,1.0,1.0,0.0,9.0,W
+2024-05-12,Away,Karagümrük,Other_Team,65.0,1.0,1.0,0.0,7.0,W
+2024-05-19,Home,Fenerbahçe,Big_Rival,69.0,1.0,1.0,0.0,7.0,L
+2024-05-26,Away,Konyaspor,Other_Team,66.0,0.6666666666666666,0.8,0.2,7.0,W
+2024-08-09,Home,Hatayspor,Other_Team,71.0,0.6666666666666666,0.8,0.2,21.0,W
+2024-08-16,Away,Konyaspor,Other_Team,60.0,0.6666666666666666,0.8,0.2,7.0,W
+2024-08-31,Away,Adana Dem.,Other_Team,58.0,1.0,0.8,0.2,15.0,W
+2024-09-14,Home,Rizespor,Other_Team,56.0,1.0,0.8,0.2,14.0,W
+2024-09-17,Home,Gaziantep,Other_Team,63.0,1.0,1.0,0.0,3.0,W
+2024-09-21,Away,Fenerbahçe,Big_Rival,44.0,1.0,1.0,0.0,4.0,W
+2024-09-28,Home,Kasımpaşa,Other_Team,50.0,1.0,1.0,0.0,7.0,D
+2024-10-06,Home,Alanyaspor,Other_Team,55.0,0.6666666666666666,0.8,0.0,8.0,W
+2024-10-19,Away,Antalyaspor,Other_Team,51.0,0.6666666666666666,0.8,0.0,13.0,W
+2024-10-28,Home,Beşiktaş,Big_Rival,39.0,0.6666666666666666,0.8,0.0,9.0,W
+2024-11-10,Home,Samsunspor,Other_Team,59.0,1.0,0.8,0.0,13.0,W
+2024-11-23,Away,BB Bodrumspor,Other_Team,67.0,1.0,0.8,0.0,13.0,W
+2024-12-01,Home,Eyüpspor,Other_Team,66.0,1.0,1.0,0.0,8.0,D
+2024-12-08,Away,Sivasspor,Other_Team,51.0,0.6666666666666666,0.8,0.0,7.0,W
+2024-12-16,Home,Trabzonspor,Big_Rival,58.0,0.6666666666666666,0.8,0.0,8.0,W
+2024-12-22,Away,Kayserispor,Other_Team,50.0,0.6666666666666666,0.8,0.0,6.0,W
+2025-01-04,Home,Göztepe,Other_Team,59.0,1.0,0.8,0.0,13.0,W
+2025-01-12,Away,Başakşehir,Big_Rival,48.0,1.0,0.8,0.0,8.0,W
+2025-01-17,Away,Hatayspor,Other_Team,61.0,1.0,1.0,0.0,5.0,D
+2025-01-25,Home,Konyaspor,Other_Team,58.0,0.6666666666666666,0.8,0.0,8.0,W
+2025-02-03,Away,Gaziantep,Other_Team,52.0,0.6666666666666666,0.8,0.0,9.0,W
+2025-02-09,Home,Adana Dem.,Other_Team,66.0,0.6666666666666666,0.8,0.0,6.0,W
+2025-02-17,Away,Rizespor,Other_Team,54.0,1.0,0.8,0.0,8.0,W
+2025-02-24,Home,Fenerbahçe,Big_Rival,60.0,1.0,0.8,0.0,7.0,D
+2025-03-02,Away,Kasımpaşa,Other_Team,53.0,0.6666666666666666,0.8,0.0,6.0,D
+2025-03-09,Away,Alanyaspor,Other_Team,65.0,0.3333333333333333,0.6,0.0,7.0,W
+2025-03-14,Home,Antalyaspor,Other_Team,61.0,0.3333333333333333,0.6,0.0,5.0,W
+2025-03-29,Away,Beşiktaş,Big_Rival,47.0,0.6666666666666666,0.6,0.0,15.0,L
+2025-04-11,Away,Samsunspor,Other_Team,64.0,0.6666666666666666,0.4,0.2,13.0,W
+2025-04-18,Home,BB Bodrumspor,Other_Team,71.0,0.6666666666666666,0.6,0.2,7.0,W
+2025-04-27,Away,Eyüpspor,Other_Team,50.0,0.6666666666666666,0.8,0.2,9.0,W
+2025-05-03,Home,Sivasspor,Other_Team,72.0,1.0,0.8,0.2,6.0,W
+2025-05-10,Away,Trabzonspor,Big_Rival,58.0,1.0,0.8,0.2,7.0,W
+2025-05-18,Home,Kayserispor,Other_Team,59.0,1.0,1.0,0.0,8.0,W
+2025-05-24,Away,Göztepe,Other_Team,64.0,1.0,1.0,0.0,6.0,W
+2025-05-30,Home,Başakşehir,Big_Rival,59.0,1.0,1.0,0.0,6.0,W
+2025-08-08,Away,Gaziantep,Other_Team,60.0,1.0,1.0,0.0,21.0,W
+2025-08-15,Home,Karagümrük,Other_Team,72.0,1.0,1.0,0.0,7.0,W
+2025-08-24,Away,Kayserispor,Other_Team,66.0,1.0,1.0,0.0,9.0,W
+2025-08-30,Home,Rizespor,Other_Team,65.0,1.0,1.0,0.0,6.0,W
+2025-09-13,Away,Eyüpspor,Other_Team,65.0,1.0,1.0,0.0,14.0,W
+2025-09-22,Home,Konyaspor,Other_Team,52.0,1.0,1.0,0.0,9.0,W
+2025-09-26,Away,Alanyaspor,Other_Team,54.0,1.0,1.0,0.0,4.0,W
+2025-10-04,Home,Beşiktaş,Big_Rival,54.0,1.0,1.0,0.0,8.0,D
+2025-10-18,Away,Başakşehir,Big_Rival,55.0,0.6666666666666666,0.8,0.0,14.0,W
+2025-10-26,Home,Göztepe,Other_Team,80.0,0.6666666666666666,0.8,0.0,8.0,W
+2025-11-01,Home,Trabzonspor,Big_Rival,58.0,0.6666666666666666,0.8,0.0,6.0,D
+2025-11-09,Away,Kocaelispor,Other_Team,66.0,0.6666666666666666,0.6,0.0,8.0,L
+2025-11-22,Home,Gençlerbirliği,Other_Team,73.0,0.3333333333333333,0.4,0.2,13.0,W
+2025-12-01,Away,Fenerbahçe,Big_Rival,44.0,0.3333333333333333,0.6,0.2,9.0,D
+2025-12-05,Home,Samsunspor,Other_Team,57.0,0.3333333333333333,0.4,0.2,4.0,W
+2025-12-13,Away,Antalyaspor,Other_Team,63.0,0.6666666666666666,0.4,0.2,8.0,W
+2025-12-21,Home,Kasımpaşa,Other_Team,72.0,0.6666666666666666,0.6,0.2,8.0,W
+2026-01-17,Home,Gaziantep,Other_Team,68.0,1.0,0.8,0.0,21.0,D
+2026-01-24,Away,Karagümrük,Other_Team,64.0,0.6666666666666666,0.6,0.0,7.0,W
+2026-02-01,Home,Kayserispor,Other_Team,67.0,0.6666666666666666,0.8,0.0,8.0,W
+2026-02-08,Away,Rizespor,Other_Team,60.0,0.6666666666666666,0.8,0.0,7.0,W
+2026-02-13,Home,Eyüpspor,Other_Team,62.0,1.0,0.8,0.0,5.0,W
+2026-02-21,Away,Konyaspor,Other_Team,61.0,1.0,0.8,0.0,8.0,L
+2026-02-28,Home,Alanyaspor,Other_Team,60.0,0.6666666666666666,0.8,0.2,7.0,W
+2026-03-07,Away,Beşiktaş,Big_Rival,40.0,0.6666666666666666,0.8,0.2,7.0,W
+2026-03-14,Home,Başakşehir,Big_Rival,67.0,0.6666666666666666,0.8,0.2,7.0,W
+2026-04-04,Away,Trabzonspor,Big_Rival,64.0,1.0,0.8,0.2,21.0,L
+2026-04-08,Away,Göztepe,Other_Team,68.0,0.6666666666666666,0.6,0.4,4.0,W
+2026-04-12,Home,Kocaelispor,Other_Team,67.0,0.6666666666666666,0.8,0.2,4.0,D
+2026-04-18,Away,Gençlerbirliği,Other_Team,57.0,0.3333333333333333,0.6,0.2,6.0,W
+2026-04-26,Home,Fenerbahçe,Big_Rival,63.0,0.6666666666666666,0.6,0.2,8.0,W
+2026-05-02,Away,Samsunspor,Other_Team,45.0,0.6666666666666666,0.6,0.2,6.0,L
+2026-05-09,Home,Antalyaspor,Other_Team,70.0,0.6666666666666666,0.6,0.2,7.0,W
+2026-05-17,Away,Kasımpaşa,Other_Team,71.0,0.6666666666666666,0.6,0.2,8.0,L
